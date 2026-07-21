@@ -1,5 +1,7 @@
 # HCP Interaction CRM
 
+**Live App:** [https://hcp-crm-xi.vercel.app/](https://hcp-crm-xi.vercel.app/)
+
 An AI-first Customer Relationship Management system for logging and managing Healthcare Professional (HCP) interactions. Built with FastAPI, LangGraph, React, and PostgreSQL.
 
 ---
