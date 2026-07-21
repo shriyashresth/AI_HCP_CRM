@@ -40,7 +40,7 @@ This application allows pharmaceutical field representatives to log, edit, and t
 - Retrieves interaction history per HCP
 
 ---
-![HCP Photo](<LLM App.png>)
+![HCP](CRM1.jpeg)![HCP](CRM2.jpeg)
 
 ## Architecture
 
