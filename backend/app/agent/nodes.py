@@ -25,7 +25,7 @@ logger = logging.getLogger(__name__)
 
 settings = get_settings()
 groq_client = Groq(api_key=settings.GROQ_API_KEY)
-MODEL = "llama-3.1-8b-instant"  # gemma2-9b-it was decommissioned by Groq; this is the official replacement
+MODEL = "openai/gpt-oss-20b"  # llama-3.1-8b-instant is no longer served by Groq; this supports tool calling
 
 
 def _call_groq(prompt: str, temperature: float = 0.0) -> str:
